@@ -1,0 +1,11 @@
+Scenario_ID,Scenario_Name,Test_Category,Expected_Answer_Key,RF_Prediction,IsoForest_Prediction,Hybrid_System_Verdict,Result
+1,Standard Web Browsing,Normal,Normal,Normal,Normal,Normal,PASS
+2,Normal University Backup Burst,Normal Burst,Normal,Normal,Normal,Normal,PASS
+3,Fast Nmap SYN Port Scan,Known Attack,Malicious,Malicious,Anomaly,Malicious,PASS
+4,Slow Stealth Port Scan (Adversarial),Adversarial Noise,Malicious,Malicious,Anomaly,Malicious,PASS
+5,SSH Root Brute Force,Known Attack,Malicious,Malicious,Anomaly,Malicious,PASS
+6,Low-and-Slow Credential Stuffing,Adversarial Noise,Malicious,Malicious,Normal,Malicious,PASS
+7,High-Volume SYN Flood DDoS,Known Attack,Malicious,Malicious,Anomaly,Malicious,PASS
+8,Periodic C2 Malware Beaconing,Known Attack,Malicious,Malicious,Anomaly,Malicious,PASS
+9,Novel Zero-Day Exfiltration Anomaly,New Attack Type,Malicious,Normal,Anomaly,Malicious,PASS
+10,Adversarial Padded Malicious Flow,Adversarial Noise,Malicious,Malicious,Normal,Malicious,PASS

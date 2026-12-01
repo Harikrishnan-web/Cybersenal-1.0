@@ -1,0 +1,18 @@
+2026-12-01 08:10:01 INFO sshd[1011]: Accepted publickey for admin from 10.0.1.15 port 51234
+2026-12-01 08:11:15 INFO nginx[210]: GET /portal/login 200 OK src=10.0.4.88
+2026-12-01 08:14:22 WARN sshd[1045]: Failed password for root from 192.168.1.105 port 44312
+2026-12-01 08:14:24 WARN sshd[1045]: Failed password for root from 192.168.1.105 port 44315
+2026-12-01 08:14:25 WARN sshd[1045]: Failed password for root from 192.168.1.105 port 44319
+2026-12-01 08:14:27 WARN sshd[1045]: Failed password for invalid user oracle from 192.168.1.105 port 44322
+2026-12-01 08:15:10 INFO firewall[88]: ALLOW TCP 10.0.2.20:54321 -> 172.16.0.5:443
+2026-12-01 08:16:02 ALERT firewall[88]: SYN_FLOOD_DETECTED src=45.33.22.11 dst=10.0.0.10 packets=850/sec
+2026-12-01 08:18:45 WARN kernel: [UFW BLOCK] IN=eth0 SRC=185.220.101.4 DST=10.0.0.10 PROTO=TCP DPT=22
+2026-12-01 08:18:46 WARN kernel: [UFW BLOCK] IN=eth0 SRC=185.220.101.4 DST=10.0.0.10 PROTO=TCP DPT=23
+2026-12-01 08:18:46 WARN kernel: [UFW BLOCK] IN=eth0 SRC=185.220.101.4 DST=10.0.0.10 PROTO=TCP DPT=8080
+2026-12-01 08:18:47 WARN kernel: [UFW BLOCK] IN=eth0 SRC=185.220.101.4 DST=10.0.0.10 PROTO=TCP DPT=3389
+2026-12-01 08:20:11 ALERT edr[402]: Outbound periodic HTTP beacon detected host=LAB-PC-04 dst=203.0.113.99 interval=60s
+2026-12-01 08:22:05 INFO nginx[210]: GET /index.html 200 OK src=10.0.3.42
+2026-12-01 08:25:19 WARN sshd[1099]: Failed password for ubuntu from 91.240.118.22 port 39102
+2026-12-01 08:25:20 WARN sshd[1099]: Failed password for ubuntu from 91.240.118.22 port 39108
+2026-12-01 08:25:21 WARN sshd[1099]: Failed password for ubuntu from 91.240.118.22 port 39115
+2026-12-01 08:28:00 INFO systemd[1]: Started Daily apt download activities.

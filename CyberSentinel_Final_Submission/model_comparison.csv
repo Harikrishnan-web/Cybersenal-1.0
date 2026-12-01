@@ -1,0 +1,4 @@
+Model,Type,Accuracy,Precision,Recall,F1_Score
+Random Forest,Supervised Classifier,1.0,1.0,1.0,1.0
+Logistic Regression,Supervised Classifier,1.0,1.0,1.0,1.0
+Isolation Forest,Unsupervised Anomaly Detector,0.8976,0.8365,0.8529,0.8447
